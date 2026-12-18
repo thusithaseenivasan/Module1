@@ -24,6 +24,7 @@ print(x.imag)
 ```
 
 ## Output
+<img width="1091" height="312" alt="image" src="https://github.com/user-attachments/assets/4efb4e41-e9b7-46a9-bc72-f4aa7f0e5583" />
 
 ## Result
 thus the program executed successfully
