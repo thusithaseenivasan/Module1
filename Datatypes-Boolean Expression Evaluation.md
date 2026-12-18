@@ -30,3 +30,4 @@ print("d:", d)
 <img width="1496" height="466" alt="image" src="https://github.com/user-attachments/assets/e713295a-5ab5-4d8f-b3b0-fcb49dae070a" />
 
 ## Result
+Thus the program executed succcessfully
